@@ -12,7 +12,7 @@ def create_table():
     conn.commit()
 
 def add_data(task, task_status, task_due_date):
-    c.execute('INSERT INTO tasktable (task, task_status, str(task_due_date)) VALUES (?, ?, ?)', (task, task_status, task_due_date))
+    c.execute('INSERT INTO tasktable (task, task_status, task_due_date) VALUES (?, ?, ?)', (task, task_status, str(task_due_date)))
     conn.commit()
 
 def view_all_data():
